@@ -65,7 +65,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "devise", "~> 4.9"
+gem "devise", "~> 5.0"
 gem "pundit", "~> 2.5"
 gem "rspec-rails", "~> 8.0"
 gem "faker", "~> 3.5"
