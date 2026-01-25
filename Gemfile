@@ -68,5 +68,5 @@ end
 gem "devise", "~> 4.9"
 gem "pundit", "~> 2.5"
 gem "rspec-rails", "~> 8.0"
-gem "faker", "~> 3.5"
+gem "faker", "~> 3.6"
 gem "factory_bot_rails", "~> 6.5"
